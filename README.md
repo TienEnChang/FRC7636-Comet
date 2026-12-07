@@ -73,6 +73,14 @@ Preserve the original source when adapting the project, as requested in the orig
 
 ## Resources
 
+### Operator Control Diagram
+
+Original reference diagram for the driver and operator controls.
+
+![Comet driver and operator control diagram](https://user-images.githubusercontent.com/44332180/139131749-eec468e9-8a0e-45da-8925-54f4e668a4a7.jpeg)
+
+### Documentation and Source Code
+
 - [Project documentation](docs/project-documentation.md): original environment notes and operator-control diagram
 - [Integrated robot project](https://github.com/TienEnChang/FRC7636-Comet/tree/master/full-code)
 - [Compass Drive implementation](https://github.com/TienEnChang/FRC7636-Comet/tree/master/full-code/src/main/java/frc/lib/victorspx/compassdrive)
