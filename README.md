@@ -1,4 +1,4 @@
-# Comet Robot Control Software
+# Comet — Compass Drive for FRC Team 7636
 
 ## Overview
 
