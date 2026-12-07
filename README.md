@@ -45,7 +45,6 @@ Open `full-code/` in a WPILib development environment and start with `src/main/j
 - **Control system:** [Compass Drive workflow, driver controls, and subsystem integration](docs/control-system.md).
 - **Build and restoration:** [environment setup, vendor dependencies, package configuration, and source-code issues](docs/build-restoration.md).
 - **Source code:** [integrated robot project](full-code/) and [Compass Drive implementation](full-code/src/main/java/frc/lib/victorspx/compassdrive/).
-- **Historical documentation:** [original README, preserved unchanged](docs/project-documentation.md).
 
 ## Resources
 

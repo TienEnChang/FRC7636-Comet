@@ -23,4 +23,9 @@ Preserve the original source when adapting the project, as requested in the orig
 
 ## Historical Environment Notes
 
-The [original README](project-documentation.md) preserves the original WPILib extension and Docker links, operator-control diagram, and request to retain the original source. The checked-in build configuration and source describe a historical development setup; the restoration items above must be addressed before compilation.
+The original development notes list these environment references:
+
+- [WPILib extension for VS Code](https://marketplace.visualstudio.com/items?itemName=wpilibsuite.vscode-wpilib)
+- [roboRIO cross-compilation Docker image](https://hub.docker.com/r/wpilib/roborio-cross-ubuntu)
+
+These links document the original setup. Match dependencies to the historical project and address the restoration items above before compilation. The original operator-control diagram is retained in the README's [Resources section](../README.md#resources).
